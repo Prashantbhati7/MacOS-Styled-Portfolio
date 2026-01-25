@@ -1,4 +1,5 @@
-import { Welcome,Navbar } from "#components"
+import { Welcome,Navbar,Dock } from "#components"
+
 
 function App() {
 
@@ -6,6 +7,7 @@ function App() {
     <main>
       <Navbar/>
       <Welcome/>
+      <Dock/>
     </main>
   )
 }

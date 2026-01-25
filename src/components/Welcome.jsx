@@ -3,7 +3,7 @@ import gsap from 'gsap';
 import React from 'react'
 const font_wt = {subtitle:{min:200 , max:800,default:200},title:{min:200 , max:800,default:500}}
 const textHover = (container,type)=>{
-    if (!container) return
+    if (!container) return ()=> {};
     const letters = container.querySelectorAll('span');
     // console.log("container is ",container," type is ",type);
     // console.log("letters are ",letters);

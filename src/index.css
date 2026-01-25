@@ -96,7 +96,7 @@ body {
       img {
         @apply object-cover object-center;
       }
-    }
+    } 
   }
 
   #window-controls {
